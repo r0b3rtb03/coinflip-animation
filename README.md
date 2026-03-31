@@ -15,3 +15,6 @@ A sleek, interactive coin flip web application built with HTML, CSS, and vanilla
 * **HTML5:** Semantic document structure.
 * **CSS3:** Custom properties (variables), 3D transforms, keyframe animations, and flexbox layouts.
 * **JavaScript (ES6+):** DOM manipulation, state management, and synchronized animation
+
+https://github.com/user-attachments/assets/65973caf-04f4-42d7-8f1a-6acea3ad7100
+
